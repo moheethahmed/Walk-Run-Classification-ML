@@ -93,6 +93,14 @@ Walk-Run-Classification-ML/
 The project compares multiple machine learning classification algorithms to identify the most suitable model for distinguishing walking from running activities. The final model should be selected based on its evaluation performance, particularly the F1-score and ROC-AUC.
 
 The project demonstrates how accelerometer and gyroscope sensor data can be used for human activity recognition through machine learning.
+<img width="584" height="384" alt="image" src="https://github.com/user-attachments/assets/2287bbc0-bced-486e-bf8a-4e2b6ab6ddbe" />
+<img width="1383" height="1184" alt="image" src="https://github.com/user-attachments/assets/2a14c6ae-8d63-4c37-a34c-186b21eccc6b" />
+<img width="1369" height="1184" alt="image" src="https://github.com/user-attachments/assets/f68a1a87-3c83-4274-8587-19a797df05cd" />
+<img width="934" height="684" alt="image" src="https://github.com/user-attachments/assets/48298362-2565-4076-9705-0fe8cdd978b3" />
+<img width="684" height="384" alt="image" src="https://github.com/user-attachments/assets/df83fbc4-94c0-407c-9ea8-2c1175fa406a" />
+<img width="1280" height="584" alt="image" src="https://github.com/user-attachments/assets/bd120794-c8d8-49f4-b6da-f82906a69b61" />
+<img width="578" height="484" alt="image" src="https://github.com/user-attachments/assets/533f1862-264c-413b-9079-65290d979882" />
+<img width="459" height="464" alt="image" src="https://github.com/user-attachments/assets/e31d90a5-d195-4211-92b6-f2e8c268c999" />
 
 ## Future Improvements
 
